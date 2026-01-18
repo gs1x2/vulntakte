@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="card" style="max-width: 300px; margin: 0 auto;">
+    <h2>Регистрация</h2>
+    {% if error %}
+        <div class="alert">{{ error }}</div>
+    {% endif %}
+    <form method="post">
+        <input type="text" name="username" placeholder="Ваше имя">
+        <input type="password" name="password" placeholder="Придумайте пароль">
+        <button type="submit" style="background: #4bb34b;">Зарегистрироваться</button>
+    </form>
+    <div style="margin-top: 20px; text-align: center;">
+        <a href="/login" style="color: #4a76a8; text-decoration: none;">У меня уже есть аккаунт</a>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  vulnerable-app:
+    build: .
+    ports:
+      - "127.0.0.1:5000:5000"
+    volumes:
+      - .:/app
+    environment:
+      - FLASK_APP=app.py
+      - FLASK_DEBUG=1
+    networks:
+      - ctf-net
+
+networks:
+  ctf-net:
+    driver: bridge

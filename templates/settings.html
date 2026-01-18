@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="card">
+    <h2>Редактирование профиля</h2>
+    <form method="post" enctype="multipart/form-data">
+        <label>Статус:</label>
+        <input type="text" name="status" placeholder="О себе">
+        
+        <label>Аватарка:</label>
+        <input type="file" name="avatar" style="margin-bottom: 15px;">
+        
+        <button type="submit">Сохранить</button>
+    </form>
+</div>
+{% endblock %}
